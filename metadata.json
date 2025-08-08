@@ -1,0 +1,16 @@
+{
+	"name": "Relitift",
+	"version": "1.0",
+	"description": "Mod made for the Trijam #333 (Part 2/3)",
+
+	"credits": [
+		{
+			"name": "sphis-sinco",
+			"title": "Diavy Developer and Mod Developer",
+			"socials": "https://sphis-sinco.carrd.co"
+		}
+	],
+
+	"priority": 1,
+	"active": true
+}
