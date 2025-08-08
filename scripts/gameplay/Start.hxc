@@ -1,0 +1,15 @@
+function gameplay_setDialogue()
+{
+	PlayState.instance.deleteAllDialogue();
+	FlxG.save.bind('DiavyMod-Relitift', 'Sinco');
+
+        if (FlxG.save.data.played == null)
+                FlxG.save.data.played = false;
+        else
+                FlxG.save.data.played = true;
+
+        if (FlxG.save.data.played)
+                PlayState.instance.addDialogueJsonPath('intro/greeting-playedbefore');
+        else
+                PlayState.instance.addDialogueJsonPath('intro/greeting');
+}
