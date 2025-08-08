@@ -1,0 +1,4 @@
+function LoadGame()
+{
+        PlayState.instance.addDialogueJsonPath('game/Piece1');
+}

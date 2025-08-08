@@ -9,7 +9,12 @@ function gameplay_setDialogue()
                 FlxG.save.data.played = true;
 
         if (FlxG.save.data.played)
+        {
                 PlayState.instance.addDialogueJsonPath('intro/greeting-playedbefore');
+        }
         else
+        {
                 PlayState.instance.addDialogueJsonPath('intro/greeting');
+                ScriptManager.callScript('LoadTutorial');
+        }
 }

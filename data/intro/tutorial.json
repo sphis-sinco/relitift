@@ -1,0 +1,44 @@
+[
+        {
+                "line": "What is going to happen is that you are going to pick options.",
+                "character": "",
+                "background": "",
+                "script_events": [
+                        {
+                                "name": "LoadGame",
+                                "args": []
+                        }
+                ]
+        },
+        {
+                "line": "Depending on the option you pick.",
+                "character": "",
+                "background": ""
+        },
+        {
+                "line": "Different things will happen.",
+                "character": "",
+                "background": ""
+        },
+        {
+                "line": "But one thing will stay true.",
+                "character": "",
+                "background": ""
+        },
+        {
+                "line": "Reality will try and keep it from happening.",
+                "character": "",
+                "background": ""
+        },
+        {
+                "line": "Think of it like making a wish with a gene.",
+                "character": "",
+                "background": ""
+        },
+        {
+                "line": "There's always a twist.",
+                "character": "",
+                "background": "",
+                "speed": 0.1
+        }
+]

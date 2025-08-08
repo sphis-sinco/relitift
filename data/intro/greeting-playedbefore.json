@@ -8,5 +8,22 @@
                 "line": "Welcome back.",
                 "character": "",
                 "background": ""
+        },
+        {
+                "line": "Do you remember?",
+                "character": "",
+                "background": "",
+                "choices": [
+                        {
+                                "keyString": "Y",
+                                "name": "Yes",
+                                "script_event": "LoadGame"
+                        },
+                        {
+                                "keyString": "N",
+                                "name": "Don't flip the light switch",
+                                "script_event": "LoadTutorial"
+                        }
+                ]
         }
 ]

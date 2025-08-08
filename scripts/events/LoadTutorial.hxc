@@ -1,0 +1,4 @@
+function LoadTutorial()
+{
+        PlayState.instance.addDialogueJsonPath('intro/tutorial');
+}
